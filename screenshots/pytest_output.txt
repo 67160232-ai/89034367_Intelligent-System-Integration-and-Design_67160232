@@ -1,0 +1,62 @@
+============================= test session starts =============================
+platform win32 -- Python 3.13.5, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\thewa\AppData\Local\Programs\Python\Python313\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\thewa\Downloads\Archive\03_Starter_Code
+configfile: pytest.ini
+testpaths: tests
+plugins: anyio-4.15.1
+collecting ... collected 51 items
+
+tests/test_end_to_end.py::test_request1_check_schedule PASSED            [  1%]
+tests/test_end_to_end.py::test_request2_find_rooms PASSED                [  3%]
+tests/test_end_to_end.py::test_tc04_invalid_student_message PASSED       [  5%]
+tests/test_end_to_end.py::test_invalid_student_id_format PASSED          [  7%]
+tests/test_end_to_end.py::test_tc06_service_unavailable_does_not_crash PASSED [  9%]
+tests/test_end_to_end.py::test_empty_question PASSED                     [ 11%]
+tests/test_mock_services.py::test_schedule_valid_student PASSED          [ 13%]
+tests/test_mock_services.py::test_schedule_without_date_returns_all_days PASSED [ 15%]
+tests/test_mock_services.py::test_schedule_unknown_student_404 PASSED    [ 17%]
+tests/test_mock_services.py::test_schedule_invalid_inputs_400 PASSED     [ 19%]
+tests/test_mock_services.py::test_schedule_student_without_classes PASSED [ 21%]
+tests/test_mock_services.py::test_rooms_expected_sets PASSED             [ 23%]
+tests/test_mock_services.py::test_rooms_none_available PASSED            [ 25%]
+tests/test_mock_services.py::test_tc10_boundary_overlap_is_not_conflict PASSED [ 27%]
+tests/test_mock_services.py::test_rooms_other_date_has_different_bookings PASSED [ 29%]
+tests/test_mock_services.py::test_rooms_validation PASSED                [ 31%]
+tests/test_optional_gemini.py::test_parse_intent_validation PASSED       [ 33%]
+tests/test_optional_gemini.py::test_no_api_key_returns_none PASSED       [ 35%]
+tests/test_optional_gemini.py::test_valid_structured_response PASSED     [ 37%]
+tests/test_optional_gemini.py::test_sdk_error_falls_back_and_does_not_leak_key PASSED [ 39%]
+tests/test_optional_gemini.py::test_router_falls_back_to_rule_based_when_gemini_unavailable PASSED [ 41%]
+tests/test_task_a_clients.py::test_tc01_get_schedule_returns_expected_schedule PASSED [ 43%]
+tests/test_task_a_clients.py::test_tc02_get_available_rooms_returns_rooms PASSED [ 45%]
+tests/test_task_a_clients.py::test_tc04_unknown_student_raises_helpful_api_error PASSED [ 47%]
+tests/test_task_a_clients.py::test_tc07_invalid_time_range_raises_api_error PASSED [ 49%]
+tests/test_task_a_clients.py::test_tc06_service_down_raises_api_error_not_crash PASSED [ 50%]
+tests/test_task_b_controller.py::test_find_last_class_end PASSED         [ 52%]
+tests/test_task_b_controller.py::test_compute_search_interval_normal PASSED [ 54%]
+tests/test_task_b_controller.py::test_compute_search_interval_clipped_to_closing_time PASSED [ 56%]
+tests/test_task_b_controller.py::test_compute_search_interval_too_short_or_after_closing PASSED [ 58%]
+tests/test_task_b_controller.py::test_tc03_integrated_query PASSED       [ 60%]
+tests/test_task_b_controller.py::test_tc03_integrated_other_student PASSED [ 62%]
+tests/test_task_b_controller.py::test_tc05_no_available_rooms PASSED     [ 64%]
+tests/test_task_b_controller.py::test_integrated_too_late_in_day PASSED  [ 66%]
+tests/test_task_b_controller.py::test_tc09_no_classes PASSED             [ 68%]
+tests/test_task_c_router.py::test_route_intent_mandatory_questions[\u0e27\u0e31\u0e19\u0e19\u0e35\u0e49\u0e09\u0e31\u0e19\u0e21\u0e35\u0e40\u0e23\u0e35\u0e22\u0e19\u0e27\u0e34\u0e0a\u0e32\u0e2d\u0e30\u0e44\u0e23\u0e1a\u0e49\u0e32\u0e07?-schedule] PASSED [ 70%]
+tests/test_task_c_router.py::test_route_intent_mandatory_questions[\u0e02\u0e2d\u0e14\u0e39\u0e15\u0e32\u0e23\u0e32\u0e07\u0e40\u0e23\u0e35\u0e22\u0e19\u0e2b\u0e19\u0e48\u0e2d\u0e22-schedule] PASSED [ 72%]
+tests/test_task_c_router.py::test_route_intent_mandatory_questions[\u0e2b\u0e49\u0e2d\u0e07\u0e44\u0e2b\u0e19\u0e27\u0e48\u0e32\u0e07\u0e0a\u0e48\u0e27\u0e07 13:00\u201315:00?-room] PASSED [ 74%]
+tests/test_task_c_router.py::test_route_intent_mandatory_questions[\u0e21\u0e35\u0e2b\u0e49\u0e2d\u0e07\u0e27\u0e48\u0e32\u0e07\u0e15\u0e2d\u0e19 10:00-12:00 \u0e44\u0e2b\u0e21-room] PASSED [ 76%]
+tests/test_task_c_router.py::test_route_intent_mandatory_questions[\u0e2b\u0e25\u0e31\u0e07\u0e08\u0e32\u0e01\u0e40\u0e23\u0e35\u0e22\u0e19\u0e40\u0e2a\u0e23\u0e47\u0e08 \u0e21\u0e35\u0e2b\u0e49\u0e2d\u0e07\u0e44\u0e2b\u0e19\u0e27\u0e48\u0e32\u0e07\u0e43\u0e2b\u0e49\u0e17\u0e33\u0e07\u0e32\u0e19\u0e01\u0e25\u0e38\u0e48\u0e21\u0e1a\u0e49\u0e32\u0e07?-integrated] PASSED [ 78%]
+tests/test_task_c_router.py::test_route_intent_mandatory_questions[\u0e40\u0e25\u0e34\u0e01\u0e40\u0e23\u0e35\u0e22\u0e19\u0e41\u0e25\u0e49\u0e27\u0e21\u0e35\u0e2b\u0e49\u0e2d\u0e07\u0e27\u0e48\u0e32\u0e07\u0e44\u0e2b\u0e21-integrated] PASSED [ 80%]
+tests/test_task_c_router.py::test_tc08_ambiguous_intent_is_unknown[(\u0e27\u0e48\u0e32\u0e07)0] PASSED [ 82%]
+tests/test_task_c_router.py::test_tc08_ambiguous_intent_is_unknown[(\u0e27\u0e48\u0e32\u0e07)1] PASSED [ 84%]
+tests/test_task_c_router.py::test_tc08_ambiguous_intent_is_unknown[\u0e2a\u0e27\u0e31\u0e2a\u0e14\u0e35] PASSED [ 86%]
+tests/test_task_c_router.py::test_tc08_ambiguous_intent_is_unknown[\u0e0a\u0e48\u0e27\u0e22\u0e2b\u0e19\u0e48\u0e2d\u0e22] PASSED [ 88%]
+tests/test_task_c_router.py::test_tc08_ambiguous_intent_is_unknown[\u0e27\u0e31\u0e19\u0e19\u0e35\u0e49\u0e2d\u0e32\u0e01\u0e32\u0e28\u0e40\u0e1b\u0e47\u0e19\u0e2d\u0e22\u0e48\u0e32\u0e07\u0e44\u0e23] PASSED [ 90%]
+tests/test_task_c_router.py::test_tc08_ambiguous_intent_is_unknown[\u0e2b\u0e49\u0e2d\u0e07] PASSED [ 92%]
+tests/test_task_c_router.py::test_tc08_ambiguous_question_gets_helpful_message PASSED [ 94%]
+tests/test_task_c_router.py::test_tc07_invalid_or_reversed_time_range_is_rejected_nicely PASSED [ 96%]
+tests/test_task_c_router.py::test_room_question_without_time_range_asks_for_it PASSED [ 98%]
+tests/test_ui_smoke.py::test_ui_builds PASSED                            [100%]
+
+============================= 51 passed in 15.19s =============================
